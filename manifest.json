@@ -1,7 +1,7 @@
 {
   "name": "Proposta Solar",
   "short_name": "Proposta",
-  "start_url": "/",
+  "start_url": "/PROPOSTA-COMERCIAL-BROKER/",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#16a34a",
@@ -10,3 +10,4 @@
     { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
   ]
 }
+
